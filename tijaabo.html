@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart Product Search & Filter</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    /* Filter section */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    input, select {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: #4caf50;
+    }
+
+    /* Product container */
+    #productList {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .product p {
+      margin: 5px 0;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🛒 Cart Product Search & Filter</h1>
+
+  <!-- Filter Section -->
+  <div class="filters">
+    <input type="text" id="searchInput" placeholder="Search products..." />
+    
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="fruits">Fruits</option>
+      <option value="vegetables">Vegetables</option>
+    </select>
+    
+    <!-- <label>
+      Max Price:
+      <input type="number" id="priceFilter" value="100" min="0" />
+    </label>
+  </div> -->
+
+  <!-- Product List -->
+  <div id="productList"></div>
+
+  <script>
+    // 🛍️ Sample Product Data
+    const products = [
+      { id: 1, name: "Apple", category: "fruits", price: 2 },
+      { id: 2, name: "Banana", category: "fruits", price: 1 },
+      { id: 3, name: "Mango", category: "fruits", price: 5 },
+      { id: 4, name: "Carrot", category: "vegetables", price: 3 },
+      { id: 5, name: "Potato", category: "vegetables", price: 2 },
+      { id: 6, name: "Tomato", category: "vegetables", price: 4 },
+      { id: 7, name: "Orange", category: "fruits", price: 3 },
+    ];
+
+    // 🎯 Get Elements
+    const productList = document.getElementById("productList");
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const priceFilter = document.getElementById("priceFilter");
+
+    // 🖼️ Display Products Function
+    function displayProducts(filteredProducts) {
+      productList.innerHTML = "";
+      if (filteredProducts.length === 0) {
+        productList.innerHTML = "<p>No products found.</p>";
+        return;
+      }
+
+      filteredProducts.forEach(p => {
+        const div = document.createElement("div");
+        div.classList.add("product");
+        div.innerHTML = `
+          <h3>${p.name}</h3>
+          <p>Category: ${p.category}</p>
+          <p>Price: $${p.price}</p>
+        `;
+        productList.appendChild(div);
+      });
+    }
+
+    // 🧠 Filter Logic
+    function filterProducts() {
+      const searchText = searchInput.value.toLowerCase();
+      const selectedCategory = categoryFilter.value;
+      const maxPrice = parseFloat(priceFilter.value);
+
+      const filtered = products.filter(p => {
+        const matchName = p.name.toLowerCase().includes(searchText);
+        const matchCategory = selectedCategory === "all" || p.category === selectedCategory;
+        const matchPrice = p.price <= maxPrice;
+        return matchName && matchCategory && matchPrice;
+      });
+
+      displayProducts(filtered);
+    }
+
+    // ⏰ Event Listeners
+    searchInput.addEventListener("input", filterProducts);
+    categoryFilter.addEventListener("change", filterProducts);
+    priceFilter.addEventListener("input", filterProducts);
+
+    // 🏁 Initial Display
+    displayProducts(products);
+  </script>
+</body>
+</html>

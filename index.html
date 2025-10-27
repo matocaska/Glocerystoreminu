@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hami Mini Market - Fresh Organic Vegetables Delivered Daily</title>
+    <meta name="description" content="Your trusted source for fresh, organic vegetables delivered right to your door. Shop premium quality produce from our farm.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-hami">HAMI</span><span class="logo-mini">MINI</span>
+                </div>
+             
+
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#products" class="nav-link">Products</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+        
+              
+
+                <div class="nav-icons">
+                    <button class="icon-btn" aria-label="User account">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </button>
+                    <button class="icon-btn cart-btn" aria-label="Shopping cart">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span class="hamburger"></span>
+                         <span class="hamburger"></span>
+                          <span class="hamburger"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#products" class="mobile-link">Products</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">Welcome to Hami Mini</div>
+                    <h1 class="hero-title">
+                        Fresh & Organic<br>
+                        <span class="title-highlight">Vegetables</span>
+                    </h1>
+                    <p class="hero-description">
+                        Experience the finest organic produce delivered fresh from our farm to your door. 
+                        Pure, natural, and bursting with flavor.
+                    </p>
+                    <button class="btn btn-primary btn-hero">
+                        Shop Now
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <img src="home.avif" alt="Fresh organic vegetables" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+
+
+    
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="aboutt.avif" alt="Fresh carrots" />
+                    <div class="image-overlay">
+                        <p class="overlay-text">Visit Our Farm</p>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <img src="about2.avif" alt="Farm woman with carrots" />
+                </div>
+
+                <div class="about-content">
+                    <div class="section-label">Nature Only</div>
+                    <h2 class="section-title">From Farm with Love</h2>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <div>
+                                <p class="feature-title">Natural products for lovers of healthy food.</p>
+                                <p class="feature-desc">Easy access to organic produce for complete peace of mind.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <div>
+                                <p class="feature-title">Every day fresh and quality products for you.</p>
+                                <p class="feature-desc">Delivered daily to ensure maximum freshness and nutrition.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+
+
+
+    <div style="max-width:980px;margin:40px auto;padding:0 16px; font-size: large;">
+        <div style="display:flex;align-items:center;gap:12px;background:#f9f9f9;padding:12px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.05);width:100%;">
+            <!-- Categories on the left -->
+            <div style="display:flex;align-items:center;gap:8px;">
+                <label for="categoryFilter" style="font-size:14px;color:#333;margin-right:6px;font-weight:500;">Category:</label>
+                <select id="categoryFilter" aria-label="Filter by category" style="padding:8px 10px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;">
+                    <option value="all">All Categories</option>
+                    <option value="fruits">Fruits</option>
+                    <option value="vegetables">Vegetables</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <!-- Centered search input with fixed width -->
+            <div style="margin:0 auto;display:flex;align-items:center;gap:8px;width:820px;">
+                <input id="productSearch" type="text" placeholder="Search products..." aria-label="Search products" style="flex:1;padding:10px 12px;border:1px solid #e0e0e0;border-radius:8px;font-family:inherit;outline:none;box-shadow:inset 0 1px 2px rgba(0,0,0,0.03);">
+                <button id="searchBtn" class="btn btn-primary" style="background:#2f8546;color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600;">
+                    Search
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const searchInput = document.getElementById('productSearch');
+      const searchBtn = document.getElementById('searchBtn');
+      const categorySelect = document.getElementById('categoryFilter');
+      const productCards = Array.from(document.querySelectorAll('.product-card'));
+
+      // simple keyword categories to fallback if no data-category attribute is provided
+      const keywordMap = {
+        fruits: ['papaya','strawberry','coconut','banana','apple','mango','orange'],
+        vegetables: ['peas','tomato','carrot','lettuce','spinach','cucumber','vegetable']
+      };
+
+      function inferCategoryFromText(text) {
+        const t = text.toLowerCase();
+        for (const k of keywordMap.fruits) if (t.includes(k)) return 'fruits';
+        for (const k of keywordMap.vegetables) if (t.includes(k)) return 'vegetables';
+        return 'other';
+      }
+
+      function getCardCategory(card) {
+        // prefer explicit data-category on the .product-card element
+        const explicit = (card.dataset && card.dataset.category) ? card.dataset.category.toLowerCase() : '';
+        if (explicit) return explicit;
+        // fallback to product name or image alt
+        const nameEl = card.querySelector('.product-name');
+        if (nameEl && nameEl.textContent) return inferCategoryFromText(nameEl.textContent);
+        const img = card.querySelector('img');
+        if (img && img.alt) return inferCategoryFromText(img.alt);
+        return 'other';
+      }
+
+      function filterProducts() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const cat = (categorySelect.value || 'all').toLowerCase();
+
+        productCards.forEach(card => {
+          const nameEl = card.querySelector('.product-name');
+          const nameText = nameEl ? nameEl.textContent.toLowerCase() : '';
+          const cardCategory = getCardCategory(card);
+
+          const matchesCategory = (cat === 'all') || (cardCategory === cat);
+          const matchesQuery = q === '' || nameText.includes(q);
+
+          card.style.display = (matchesCategory && matchesQuery) ? '' : 'none';
+        });
+      }
+
+      // events
+      searchBtn.addEventListener('click', filterProducts);
+      categorySelect.addEventListener('change', filterProducts);
+      searchInput.addEventListener('input', function (e) {
+        // live filter as user types (remove if you want only button/enter)
+        filterProducts();
+      });
+      // enter key triggers search
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          filterProducts();
+        }
+      });
+
+      // initial run
+      filterProducts();
+    });
+    </script>
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-description">Browse our selection of fresh, organic produce</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo 1.avif" alt="Papaya" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Papaya</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$120.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo2.avif" alt="Green Peas" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Green Peas</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$120.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo3.webp" alt="Fresh Tomato" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fresh Tomato</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$120.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo4.avif" alt="Tea Bag" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tea Bag</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$100.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo5.avif" alt="Organic Tomato" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Organic Tomato</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$100.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo6.avif" alt="Vegan Egg Replacer" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Vegan Egg Replacer</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$100.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo7.avif" alt="Strawberry Vanilla" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Strawberry Vanilla</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$100.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="photo8.avif" alt="Fresh Coconut" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fresh Coconut</h3>
+                        <div class="product-pricing">
+                            <span class="price-old">$180.00</span>
+                            <span class="price-new">$100.00</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-value">4.5</span>
+                            </div>
+                            <button class="btn btn-sm">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn-primary btn-lg">
+                    All Products
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/>
+                        <circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us what you're looking for..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    <p class="contact-info-desc">Visit our store or reach out through any of the following methods.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>063
+                                    71938886
+                                </p>
+                                <p>hargiesa </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@hamiminimarket.com</p>
+                                <p>support@hamiminimarket.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>main road</p>
+                                <p>welcome to hargiesa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">
+                        <span class="logo-hami">HAMI</span><span class="logo-mini">MINI</span>
+                    </h3>
+                    <p class="footer-description">
+                        Your trusted source for fresh, organic vegetables delivered right to your door.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-title">Customer Service</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="newsletter-desc">Subscribe to get updates on fresh arrivals and special offers.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Hami Mini Market. All rights reserved. Designed by mohamede mooge 2025.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
